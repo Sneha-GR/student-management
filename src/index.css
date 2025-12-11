@@ -11,3 +11,38 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+:root{
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --accent: #2b6cb0;
+  --muted: #6b7280;
+  --danger: #e53e3e;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; margin:0; background:var(--bg); color:#111}
+.app{max-width:980px;margin:28px auto;padding:20px}
+header h1{margin:0;font-size:1.6rem}
+header p{margin:6px 0 18px;color:var(--muted)}
+.student-form{background:var(--card);padding:14px;border-radius:8px;box-shadow:0 6px 18px rgba(17,24,39,0.06);margin-bottom:18px}
+.student-form h2{margin-top:0}
+.student-form label{display:block;margin-bottom:10px;font-size:0.95rem}
+.student-form input{width:100%;padding:8px 10px;border:1px solid #d1d5db;border-radius:6px;margin-top:6px}
+.form-actions{display:flex;gap:8px;margin-top:10px}
+button{background:var(--accent);border:none;color:white;padding:8px 12px;border-radius:8px;cursor:pointer}
+button.btn-secondary{background:#eef2ff;color:#111}
+button.btn-danger{background:var(--danger)}
+.error{color:var(--danger);margin-top:6px}
+.search-row{margin-bottom:10px}
+.search-row input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #d1d5db}
+.student-table{width:100%;border-collapse:collapse;background:var(--card);box-shadow:0 6px 18px rgba(17,24,39,0.06);border-radius:8px;overflow:hidden}
+.student-table th, .student-table td{padding:10px 12px;text-align:left;border-bottom:1px solid #eef2f6}
+.student-table thead th{background:#f1f5f9}
+.actions-col button{margin-right:6px}
+.no-data{padding:16px;background:var(--card);border-radius:8px;text-align:center;color:var(--muted)}
+.info-row{margin-top:8px;color:var(--muted)}
+.row-error{color:var(--danger);margin-top:6px}
+
+footer{margin-top:18px;color:var(--muted);font-size:0.85rem}
+
+
